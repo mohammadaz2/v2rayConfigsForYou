@@ -1,3 +1,12 @@
+trojan://6edc9363c16bb2f7861bc1ab96edd69f@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3247564%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+trojan://b84de87320ca97b4ff862f916cc67eaa@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3247565%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+trojan://bdbc9026183061770d64c6db2eab4ac7@ja262.magiclampcloud.cn:59443?type=tcp#%F0%9F%87%A8%F0%9F%87%B3247561%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+trojan://81f683c3f594588c69c9494526a57f3d@ja304.magiclampcloud.cn:59443?sni=ja304.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3247562%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+trojan://43deb843e3f5da502d0b394995fc42d2@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3247532%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+trojan://1a4dbf8b75346468b85c8d7f70c0cc75@ja304.magiclampcloud.cn:59443?type=tcp#%F0%9F%87%A8%F0%9F%87%B3247535%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+trojan://14bac0e43c849123ccb0fd0690f24316@tyy129.magiclampcloud.com:59443?sni=tyy129.magiclampcloud.com&type=tcp#%F0%9F%87%A8%F0%9F%87%B3247484%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@156.226.174.41:3232?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=t29.emnode.top#%F0%9F%87%A9%F0%9F%87%AA247491%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
+trojan://64ec9c307e484b45867d8678d4be2180@ja262.magiclampcloud.cn:59443?sni=ja262.magiclampcloud.cn&type=tcp#%F0%9F%87%A8%F0%9F%87%B3247477%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t21.emnode.top:8773?security=tls&insecure=0&headerType=none&fp=firefox&type=tcp&allowInsecure=0&sni=t21.emnode.top#%F0%9F%87%A9%F0%9F%87%AA247423%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 trojan://7e70223b-f331-41d5-9313-02b8d2df2885@krhtybay.catcat321.com:20061?type=raw&security=tls&sni=hk.catxstar.com&alpn=http%2F1.1&fp=chrome&headertype=none#%F0%9F%87%AD%F0%9F%87%B0247402%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 trojan://005b52c5-a12c-4a06-88d4-6413156a73ae@mf-panel-etke3.mf-c709uy.workers.dev:443?security=tls&sni=mf-panel-etke3.mf-c709uy.workers.dev&fp=chrome&type=ws&host=mf-panel-etke3.mf-c709uy.workers.dev&path=%2Fapi%2Fv1%2Fstream%2Fde%2Ft%2F005b52c5-a12c-4a06-88d4-6413156a73ae#%F0%9F%87%BA%F0%9F%87%B8247378%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
@@ -17,6 +26,3 @@ trojan://14bac0e43c849123ccb0fd0690f24316@118.253.167.243:59443?sni=tyy129.magic
 trojan://367473e73056a0192925e43298b88201@tyy129.magiclampcloud.com:59443?allowInsecure=0&sni=tyy129.magiclampcloud.com&type=tcp#%F0%9F%87%A8%F0%9F%87%B3246956%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 trojan://DyxOlYWfEYVf@193.8.139.22:443?sni=sb24.ir&type=tcp#%F0%9F%87%AE%F0%9F%87%B7246945%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
 trojan://afb659e0-ffab-471e-b682-696f8c5b3c47@t29.emnode.top:3232?type=tcp&security=tls&fp=chrome&sni=t29.emnode.top#%F0%9F%87%A9%F0%9F%87%AA246873%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-trojan://xhl549341@104.18.43.174:443?security=tls&alpn=h3&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=tro.baiyi.cloudns.org#%F0%9F%87%BA%F0%9F%87%B8246656%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@217.217.222.230:20003?sni=hk.catxstar.com#%F0%9F%87%A9%F0%9F%87%AA246657%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
-trojan://dHv013vydkcElOjBP24jhj@107.174.218.92:8443?sni=107.174.218.92&type=tcp#%F0%9F%87%BA%F0%9F%87%B8246658%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FSOSkeyNET
